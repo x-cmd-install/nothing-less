@@ -14,15 +14,15 @@ x install nothing-less
 
 ## Code insight
 
-Total: **25,851** lines of code across **84** files in the top 5 languages.
+Total: **38,453** lines of code across **103** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 24,870 | 1,105 | 4,025 | 73 |
-| Json | 594 | 0 | 0 | 1 |
+| Python | 37,405 | 1,413 | 5,845 | 92 |
+| Json | 655 | 0 | 0 | 1 |
 | Sh | 188 | 45 | 29 | 6 |
-| Toml | 78 | 0 | 14 | 3 |
-| Yaml | 64 | 0 | 4 | 1 |
+| Toml | 83 | 0 | 14 | 3 |
+| Yaml | 65 | 0 | 4 | 1 |
 
 ## Source
 
@@ -32,37 +32,37 @@ Total: **25,851** lines of code across **84** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.17.0` (2026-05-08)
-- **Last commit**: 2026-05-08
+- **Latest**: `1.18.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 288 · **Forks**: 8 · **Open issues**: 54 · **Contributors**: 2
+- **Stars**: 289 · **Forks**: 8 · **Open issues**: 58 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 24 · **Open PRs**: 1 · **Closed issues**: 29 · **Open issues**: 25 · **Commits**: 332
+- **Releases**: 48 · **Merged PRs**: 25 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 21 · **Commits**: 334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 1 | 0 | 14 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 1 | 0 | 14 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 1 | 0 | 14 | 0 |
-| last180d | 2026-06-20 | 0 | 0 | 1 | 0 | 14 | 0 |
-| 360d | 2025-12-22 | 27 | 3 | 1 | 29 | 25 | 178 |
-| last720d | 2024-12-27 | 47 | 24 | 1 | 29 | 25 | 332 |
+| 30d | 2026-11-18 | 1 | 1 | 0 | 6 | 12 | 2 |
+| last60d | 2026-10-19 | 1 | 1 | 0 | 6 | 12 | 2 |
+| 90d | 2026-09-19 | 1 | 1 | 0 | 6 | 12 | 2 |
+| last180d | 2026-06-21 | 1 | 1 | 0 | 6 | 12 | 2 |
+| 360d | 2025-12-23 | 28 | 4 | 0 | 37 | 21 | 180 |
+| last720d | 2024-12-28 | 48 | 25 | 0 | 37 | 21 | 334 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nothing_less-1.17.0-py3-none-any.whl](https://github.com/mpryor/nothing-less/releases/download/1.17.0/nothing_less-1.17.0-py3-none-any.whl) | 179.0 KiB | `other` |
-| [nothing_less-1.17.0-py3-none-any.whl.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.17.0/nothing_less-1.17.0-py3-none-any.whl.publish.attestation) | 8.8 KiB | `other` |
-| [nothing_less-1.17.0.tar.gz](https://github.com/mpryor/nothing-less/releases/download/1.17.0/nothing_less-1.17.0.tar.gz) | 159.7 KiB | `native/unknown` |
-| [nothing_less-1.17.0.tar.gz.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.17.0/nothing_less-1.17.0.tar.gz.publish.attestation) | 9.1 KiB | `other` |
+| [nothing_less-1.18.0-py3-none-any.whl](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0-py3-none-any.whl) | 249.8 KiB | `other` |
+| [nothing_less-1.18.0-py3-none-any.whl.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0-py3-none-any.whl.publish.attestation) | 9.2 KiB | `other` |
+| [nothing_less-1.18.0.tar.gz](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0.tar.gz) | 224.7 KiB | `native/unknown` |
+| [nothing_less-1.18.0.tar.gz.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0.tar.gz.publish.attestation) | 9.4 KiB | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nothing-less lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:38:22Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:53:47Z._
