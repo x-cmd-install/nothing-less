@@ -1,0 +1,136 @@
+about:
+  description: "A TUI pager with advanced support for tabular data, inferring/swapping delimiters, and real-time event parsing. "
+  license: MIT
+  homepage: https://mpryor.github.io/nothing-less/
+  head: f8e49a8
+  archived: false
+  latestVersion: "1.18.0"
+  latestRelease: "1.18.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-18T03:53:23Z
+timeline:
+  created: 2025-09-17
+  lastCommit: 2026-12-17
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
+popularity:
+  star: 289
+  watcher: 3
+  fork: 8
+  release: 48
+  contributor: 2
+  pullRequest: 25
+  issue: 58
+language:
+  Python: 1658335
+  Shell: 13591
+totalBytes: 1671926
+recent:
+  last30d:
+    since: 2026-11-18
+    release: 1
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 6
+    openIssue: 12
+    commit: 2
+  last60d:
+    since: 2026-10-19
+    release: 1
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 6
+    openIssue: 12
+    commit: 2
+  last90d:
+    since: 2026-09-19
+    release: 1
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 6
+    openIssue: 12
+    commit: 2
+  last180d:
+    since: 2026-06-21
+    release: 1
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 6
+    openIssue: 12
+    commit: 2
+  last360d:
+    since: 2025-12-23
+    release: 28
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 37
+    openIssue: 21
+    commit: 180
+  last720d:
+    since: 2024-12-28
+    release: 48
+    mergedPR: 25
+    openPR: 0
+    closedIssue: 37
+    openIssue: 21
+    commit: 334
+total:
+  release: 48
+  mergedPR: 25
+  openPR: 0
+  closedIssue: 37
+  openIssue: 21
+  commit: 334
+---
+path: /home/runner/.x-repo/github.com/mpryor/nothing-less
+collectedAt: 2026-12-18T03:53:26Z
+loc:
+  Python:
+    code: 37405
+    comments: 1413
+    blanks: 5845
+    files: 92
+  Json:
+    code: 655
+    comments: 0
+    blanks: 0
+    files: 1
+  Sh:
+    code: 188
+    comments: 45
+    blanks: 29
+    files: 6
+  Toml:
+    code: 83
+    comments: 0
+    blanks: 14
+    files: 3
+  Yaml:
+    code: 65
+    comments: 0
+    blanks: 4
+    files: 1
+  Css:
+    code: 48
+    comments: 0
+    blanks: 12
+    files: 1
+  Bash:
+    code: 9
+    comments: 6
+    blanks: 1
+    files: 2
+  Markdown:
+    code: 0
+    comments: 3048
+    blanks: 1265
+    files: 23
+total:
+  code: 38652
+  comments: 4533
+  blanks: 7180
+  files: 129
+---
+
+---
