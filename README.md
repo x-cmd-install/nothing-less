@@ -14,15 +14,15 @@ x install nothing-less
 
 ## Code insight
 
-Total: **38,453** lines of code across **103** files in the top 5 languages.
+Total: **28,828** lines of code across **73** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 37,405 | 1,413 | 5,845 | 92 |
-| Json | 655 | 0 | 0 | 1 |
-| Sh | 188 | 45 | 29 | 6 |
-| Toml | 83 | 0 | 14 | 3 |
-| Yaml | 65 | 0 | 4 | 1 |
+| Rust | 26,691 | 379 | 1,685 | 45 |
+| Python | 992 | 37 | 144 | 7 |
+| Json | 671 | 0 | 0 | 10 |
+| Sh | 247 | 48 | 29 | 7 |
+| Toml | 99 | 4 | 12 | 4 |
 
 ## Source
 
@@ -32,8 +32,8 @@ Total: **38,453** lines of code across **103** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.18.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Latest**: `2.0.0rc1` (2026-12-17)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 4
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **38,453** lines of code across **103** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 25 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 21 · **Commits**: 334
+- **Releases**: 49 · **Merged PRs**: 26 · **Open PRs**: 1 · **Closed issues**: 37 · **Open issues**: 21 · **Commits**: 335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 1 | 0 | 6 | 12 | 2 |
-| last60d | 2026-10-19 | 1 | 1 | 0 | 6 | 12 | 2 |
-| 90d | 2026-09-19 | 1 | 1 | 0 | 6 | 12 | 2 |
-| last180d | 2026-06-21 | 1 | 1 | 0 | 6 | 12 | 2 |
-| 360d | 2025-12-23 | 28 | 4 | 0 | 37 | 21 | 180 |
-| last720d | 2024-12-28 | 48 | 25 | 0 | 37 | 21 | 334 |
+| 30d | 2026-11-19 | 2 | 2 | 1 | 6 | 12 | 3 |
+| last60d | 2026-10-20 | 2 | 2 | 1 | 6 | 12 | 3 |
+| 90d | 2026-09-20 | 2 | 2 | 1 | 6 | 12 | 3 |
+| last180d | 2026-06-22 | 2 | 2 | 1 | 6 | 12 | 3 |
+| 360d | 2025-12-24 | 29 | 5 | 1 | 37 | 21 | 181 |
+| last720d | 2024-12-29 | 49 | 26 | 1 | 37 | 21 | 335 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for nothing-less lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T03:53:47Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T03:49:41Z._
