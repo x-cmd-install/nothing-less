@@ -32,7 +32,7 @@ Total: **28,828** lines of code across **73** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `2.0.0rc1` (2026-12-17)
+- **Latest**: `2.0.0rc2` (2026-12-17)
 - **Last commit**: 2026-12-18
 - **Assets in release**: 4
 
@@ -42,18 +42,18 @@ Total: **28,828** lines of code across **73** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 26 · **Open PRs**: 1 · **Closed issues**: 37 · **Open issues**: 21 · **Commits**: 335
+- **Releases**: 50 · **Merged PRs**: 26 · **Open PRs**: 2 · **Closed issues**: 37 · **Open issues**: 21 · **Commits**: 335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 2 | 1 | 6 | 12 | 3 |
-| last60d | 2026-10-20 | 2 | 2 | 1 | 6 | 12 | 3 |
-| 90d | 2026-09-20 | 2 | 2 | 1 | 6 | 12 | 3 |
-| last180d | 2026-06-22 | 2 | 2 | 1 | 6 | 12 | 3 |
-| 360d | 2025-12-24 | 29 | 5 | 1 | 37 | 21 | 181 |
-| last720d | 2024-12-29 | 49 | 26 | 1 | 37 | 21 | 335 |
+| 30d | 2026-11-20 | 3 | 2 | 2 | 6 | 12 | 3 |
+| last60d | 2026-10-21 | 3 | 2 | 2 | 6 | 12 | 3 |
+| 90d | 2026-09-21 | 3 | 2 | 2 | 6 | 12 | 3 |
+| last180d | 2026-06-23 | 3 | 2 | 2 | 6 | 12 | 3 |
+| 360d | 2025-12-25 | 30 | 5 | 2 | 37 | 21 | 181 |
+| last720d | 2024-12-30 | 50 | 26 | 2 | 37 | 21 | 335 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for nothing-less lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:49:41Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:37:39Z._
