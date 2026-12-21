@@ -14,15 +14,15 @@ x install nothing-less
 
 ## 代码洞察
 
-合计: **28,828** 行代码（覆盖前 5 种语言、共 **73** 个文件）。
+合计: **43,655** 行代码（覆盖前 5 种语言、共 **91** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 26,691 | 379 | 1,685 | 45 |
-| Python | 992 | 37 | 144 | 7 |
+| Rust | 41,183 | 1,019 | 2,467 | 58 |
+| Python | 1,309 | 39 | 204 | 11 |
 | Json | 671 | 0 | 0 | 10 |
 | Sh | 247 | 48 | 29 | 7 |
-| Toml | 99 | 4 | 12 | 4 |
+| Toml | 115 | 7 | 15 | 5 |
 
 ## 源代码
 
@@ -32,9 +32,9 @@ x install nothing-less
 
 ## 发布
 
-- **最新版本**: `2.0.0rc2` (2026-12-17)
-- **最近提交**: 2026-12-18
-- **Release 含资产**: 4 个
+- **最新版本**: `2.0.1` (2026-12-20)
+- **最近提交**: 2026-12-20
+- **Release 含资产**: 5 个
 
 ## 流行度
 
@@ -42,27 +42,28 @@ x install nothing-less
 
 ## 累计统计
 
-- **发布数**: 50 · **已合并 PR**: 26 · **开放 PR**: 2 · **已关闭 issue**: 37 · **开放 issue**: 21 · **提交数**: 335
+- **发布数**: 52 · **已合并 PR**: 31 · **开放 PR**: 0 · **已关闭 issue**: 37 · **开放 issue**: 21 · **提交数**: 340
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 2 | 2 | 6 | 12 | 3 |
-| last60d | 2026-10-21 | 3 | 2 | 2 | 6 | 12 | 3 |
-| 90d | 2026-09-21 | 3 | 2 | 2 | 6 | 12 | 3 |
-| last180d | 2026-06-23 | 3 | 2 | 2 | 6 | 12 | 3 |
-| 360d | 2025-12-25 | 30 | 5 | 2 | 37 | 21 | 181 |
-| last720d | 2024-12-30 | 50 | 26 | 2 | 37 | 21 | 335 |
+| 30d | 2026-11-21 | 5 | 7 | 0 | 6 | 12 | 8 |
+| last60d | 2026-10-22 | 5 | 7 | 0 | 6 | 12 | 8 |
+| 90d | 2026-09-22 | 5 | 7 | 0 | 6 | 12 | 8 |
+| last180d | 2026-06-24 | 5 | 7 | 0 | 6 | 12 | 8 |
+| 360d | 2025-12-26 | 32 | 10 | 0 | 37 | 21 | 186 |
+| last720d | 2024-12-31 | 52 | 31 | 0 | 37 | 21 | 340 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nothing_less-1.18.0-py3-none-any.whl](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0-py3-none-any.whl) | 249.8 KiB | `other` |
-| [nothing_less-1.18.0-py3-none-any.whl.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0-py3-none-any.whl.publish.attestation) | 9.2 KiB | `other` |
-| [nothing_less-1.18.0.tar.gz](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0.tar.gz) | 224.7 KiB | `native/unknown` |
-| [nothing_less-1.18.0.tar.gz.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0.tar.gz.publish.attestation) | 9.4 KiB | `other` |
+| [nothing_less-2.0.1-py3-none-macosx_11_0_arm64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-macosx_11_0_arm64.whl) | 3.3 MiB | `native/darwin/arm64` |
+| [nothing_less-2.0.1-py3-none-macosx_11_0_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-macosx_11_0_x86_64.whl) | 3.5 MiB | `native/darwin/x64` |
+| [nothing_less-2.0.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 3.5 MiB | `native/linux/arm64` |
+| [nothing_less-2.0.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl) | 3.7 MiB | `native/linux/x64` |
+| [nothing_less-2.0.1.tar.gz](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1.tar.gz) | 1.3 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -73,4 +74,4 @@ nothing-less 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T03:37:40Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T03:55:04Z._

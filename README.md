@@ -14,15 +14,15 @@ x install nothing-less
 
 ## Code insight
 
-Total: **28,828** lines of code across **73** files in the top 5 languages.
+Total: **43,655** lines of code across **91** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 26,691 | 379 | 1,685 | 45 |
-| Python | 992 | 37 | 144 | 7 |
+| Rust | 41,183 | 1,019 | 2,467 | 58 |
+| Python | 1,309 | 39 | 204 | 11 |
 | Json | 671 | 0 | 0 | 10 |
 | Sh | 247 | 48 | 29 | 7 |
-| Toml | 99 | 4 | 12 | 4 |
+| Toml | 115 | 7 | 15 | 5 |
 
 ## Source
 
@@ -32,9 +32,9 @@ Total: **28,828** lines of code across **73** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `2.0.0rc2` (2026-12-17)
-- **Last commit**: 2026-12-18
-- **Assets in release**: 4
+- **Latest**: `2.0.1` (2026-12-20)
+- **Last commit**: 2026-12-20
+- **Assets in release**: 5
 
 ## Popularity
 
@@ -42,27 +42,28 @@ Total: **28,828** lines of code across **73** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 26 · **Open PRs**: 2 · **Closed issues**: 37 · **Open issues**: 21 · **Commits**: 335
+- **Releases**: 52 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 21 · **Commits**: 340
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 2 | 2 | 6 | 12 | 3 |
-| last60d | 2026-10-21 | 3 | 2 | 2 | 6 | 12 | 3 |
-| 90d | 2026-09-21 | 3 | 2 | 2 | 6 | 12 | 3 |
-| last180d | 2026-06-23 | 3 | 2 | 2 | 6 | 12 | 3 |
-| 360d | 2025-12-25 | 30 | 5 | 2 | 37 | 21 | 181 |
-| last720d | 2024-12-30 | 50 | 26 | 2 | 37 | 21 | 335 |
+| 30d | 2026-11-21 | 5 | 7 | 0 | 6 | 12 | 8 |
+| last60d | 2026-10-22 | 5 | 7 | 0 | 6 | 12 | 8 |
+| 90d | 2026-09-22 | 5 | 7 | 0 | 6 | 12 | 8 |
+| last180d | 2026-06-24 | 5 | 7 | 0 | 6 | 12 | 8 |
+| 360d | 2025-12-26 | 32 | 10 | 0 | 37 | 21 | 186 |
+| last720d | 2024-12-31 | 52 | 31 | 0 | 37 | 21 | 340 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nothing_less-1.18.0-py3-none-any.whl](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0-py3-none-any.whl) | 249.8 KiB | `other` |
-| [nothing_less-1.18.0-py3-none-any.whl.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0-py3-none-any.whl.publish.attestation) | 9.2 KiB | `other` |
-| [nothing_less-1.18.0.tar.gz](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0.tar.gz) | 224.7 KiB | `native/unknown` |
-| [nothing_less-1.18.0.tar.gz.publish.attestation](https://github.com/mpryor/nothing-less/releases/download/1.18.0/nothing_less-1.18.0.tar.gz.publish.attestation) | 9.4 KiB | `other` |
+| [nothing_less-2.0.1-py3-none-macosx_11_0_arm64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-macosx_11_0_arm64.whl) | 3.3 MiB | `native/darwin/arm64` |
+| [nothing_less-2.0.1-py3-none-macosx_11_0_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-macosx_11_0_x86_64.whl) | 3.5 MiB | `native/darwin/x64` |
+| [nothing_less-2.0.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 3.5 MiB | `native/linux/arm64` |
+| [nothing_less-2.0.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl) | 3.7 MiB | `native/linux/x64` |
+| [nothing_less-2.0.1.tar.gz](https://github.com/mpryor/nothing-less/releases/download/2.0.1/nothing_less-2.0.1.tar.gz) | 1.3 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -73,4 +74,4 @@ Install metadata for nothing-less lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T03:37:39Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T03:55:03Z._
