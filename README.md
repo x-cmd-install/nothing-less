@@ -14,13 +14,13 @@ x install nothing-less
 
 ## Code insight
 
-Total: **48,121** lines of code across **91** files in the top 5 languages.
+Total: **48,638** lines of code across **92** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 45,162 | 1,330 | 2,783 | 61 |
+| Rust | 45,658 | 1,366 | 2,827 | 62 |
 | Python | 1,367 | 40 | 211 | 12 |
-| Json | 843 | 0 | 0 | 10 |
+| Json | 864 | 0 | 0 | 10 |
 | Css | 304 | 3 | 67 | 1 |
 | Sh | 247 | 48 | 29 | 7 |
 
@@ -32,38 +32,38 @@ Total: **48,121** lines of code across **91** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `2.1.1` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `2.2.0` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 289 · **Forks**: 8 · **Open issues**: 61 · **Contributors**: 2
+- **Stars**: 288 · **Forks**: 8 · **Open issues**: 63 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 41 · **Open PRs**: 0 · **Closed issues**: 42 · **Open issues**: 19 · **Commits**: 350
+- **Releases**: 59 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 46 · **Open issues**: 17 · **Commits**: 353
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 9 | 17 | 0 | 11 | 10 | 18 |
-| last60d | 2026-10-23 | 9 | 17 | 0 | 11 | 10 | 18 |
-| 90d | 2026-09-23 | 9 | 17 | 0 | 11 | 10 | 18 |
-| last180d | 2026-06-25 | 9 | 17 | 0 | 11 | 10 | 18 |
-| 360d | 2025-12-27 | 36 | 20 | 0 | 42 | 19 | 196 |
-| last720d | 2025-01-01 | 56 | 41 | 0 | 42 | 19 | 350 |
+| 30d | 2026-11-23 | 12 | 20 | 0 | 15 | 8 | 21 |
+| last60d | 2026-10-24 | 12 | 20 | 0 | 15 | 8 | 21 |
+| 90d | 2026-09-24 | 12 | 20 | 0 | 15 | 8 | 21 |
+| last180d | 2026-06-26 | 12 | 20 | 0 | 15 | 8 | 21 |
+| 360d | 2025-12-28 | 39 | 23 | 0 | 46 | 17 | 199 |
+| last720d | 2025-01-02 | 59 | 44 | 0 | 46 | 17 | 353 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nothing_less-2.1.1-py3-none-macosx_11_0_arm64.whl](https://github.com/mpryor/nothing-less/releases/download/2.1.1/nothing_less-2.1.1-py3-none-macosx_11_0_arm64.whl) | 3.5 MiB | `native/darwin/arm64` |
-| [nothing_less-2.1.1-py3-none-macosx_11_0_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.1.1/nothing_less-2.1.1-py3-none-macosx_11_0_x86_64.whl) | 3.7 MiB | `native/darwin/x64` |
-| [nothing_less-2.1.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/mpryor/nothing-less/releases/download/2.1.1/nothing_less-2.1.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 3.7 MiB | `native/linux/arm64` |
-| [nothing_less-2.1.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.1.1/nothing_less-2.1.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl) | 3.9 MiB | `native/linux/x64` |
-| [nothing_less-2.1.1.tar.gz](https://github.com/mpryor/nothing-less/releases/download/2.1.1/nothing_less-2.1.1.tar.gz) | 1.4 MiB | `native/unknown` |
+| [nothing_less-2.2.0-py3-none-macosx_11_0_arm64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-macosx_11_0_arm64.whl) | 3.6 MiB | `native/darwin/arm64` |
+| [nothing_less-2.2.0-py3-none-macosx_11_0_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-macosx_11_0_x86_64.whl) | 3.7 MiB | `native/darwin/x64` |
+| [nothing_less-2.2.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 3.7 MiB | `native/linux/arm64` |
+| [nothing_less-2.2.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl) | 3.9 MiB | `native/linux/x64` |
+| [nothing_less-2.2.0.tar.gz](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0.tar.gz) | 1.4 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for nothing-less lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:30:21Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:44:51Z._
