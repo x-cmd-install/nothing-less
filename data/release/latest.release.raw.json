@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4108236,
       "digest": "sha256:0a4c764e6cbdef7da7f43ea1b541d0496b68cf788ec70333652ab4f502a9af2c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T20:00:07Z",
       "updated_at": "2026-12-22T20:00:07Z",
       "browser_download_url": "https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1441509,
       "digest": "sha256:925086b61842375f3d5c63d843b76be873613203ed5098759c190ff1be005fe4",
-      "download_count": 22,
+      "download_count": 28,
       "created_at": "2026-12-22T20:00:07Z",
       "updated_at": "2026-12-22T20:00:07Z",
       "browser_download_url": "https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0.tar.gz"
