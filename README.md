@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-A TUI pager with advanced support for tabular data, inferring/swapping delimiters, and real-time event parsing. 
+nless, a TUI pager with advanced support for tabular data, inferring/swapping delimiters, and real-time event parsing. 
 
 [![x-cmd/install — nothing-less Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/nothing-less.svg)](https://x-cmd.com/install/nothing-less)
 
@@ -14,56 +14,56 @@ x install nothing-less
 
 ## Code insight
 
-Total: **48,638** lines of code across **92** files in the top 5 languages.
+Total: **54,314** lines of code across **107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 45,658 | 1,366 | 2,827 | 62 |
-| Python | 1,367 | 40 | 211 | 12 |
-| Json | 864 | 0 | 0 | 10 |
-| Css | 304 | 3 | 67 | 1 |
-| Sh | 247 | 48 | 29 | 7 |
+| Rust | 48,593 | 1,377 | 2,927 | 67 |
+| JavaScript | 2,086 | 138 | 77 | 14 |
+| Python | 1,347 | 40 | 209 | 11 |
+| Json | 878 | 0 | 0 | 11 |
+| Css | 725 | 48 | 97 | 4 |
 
 ## Source
 
 - **Upstream**: <https://github.com/mpryor/nothing-less>
-- **Homepage**: <https://mpryor.github.io/nothing-less/>
+- **Homepage**: <https://nless.dev/>
 - **License**: MIT
 
 ## Release
 
-- **Latest**: `2.2.0` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Latest**: `2.4.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 288 · **Forks**: 8 · **Open issues**: 63 · **Contributors**: 2
+- **Stars**: 299 · **Forks**: 8 · **Open issues**: 73 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 46 · **Open issues**: 17 · **Commits**: 353
+- **Releases**: 62 · **Merged PRs**: 59 · **Open PRs**: 0 · **Closed issues**: 55 · **Open issues**: 18 · **Commits**: 368
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 12 | 20 | 0 | 15 | 8 | 21 |
-| last60d | 2026-10-29 | 12 | 20 | 0 | 15 | 8 | 21 |
-| 90d | 2026-09-29 | 12 | 20 | 0 | 15 | 8 | 21 |
-| last180d | 2026-07-01 | 12 | 20 | 0 | 15 | 8 | 21 |
-| 360d | 2026-01-02 | 39 | 23 | 0 | 46 | 17 | 199 |
-| last720d | 2025-01-07 | 59 | 44 | 0 | 46 | 17 | 353 |
+| 30d | 2026-11-29 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 42 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 62 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nothing_less-2.2.0-py3-none-macosx_11_0_arm64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-macosx_11_0_arm64.whl) | 3.6 MiB | `native/darwin/arm64` |
-| [nothing_less-2.2.0-py3-none-macosx_11_0_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-macosx_11_0_x86_64.whl) | 3.7 MiB | `native/darwin/x64` |
-| [nothing_less-2.2.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 3.7 MiB | `native/linux/arm64` |
-| [nothing_less-2.2.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl) | 3.9 MiB | `native/linux/x64` |
-| [nothing_less-2.2.0.tar.gz](https://github.com/mpryor/nothing-less/releases/download/2.2.0/nothing_less-2.2.0.tar.gz) | 1.4 MiB | `native/unknown` |
+| [nothing_less-2.4.0-py3-none-macosx_11_0_arm64.whl](https://github.com/mpryor/nothing-less/releases/download/2.4.0/nothing_less-2.4.0-py3-none-macosx_11_0_arm64.whl) | 3.7 MiB | `native/darwin/arm64` |
+| [nothing_less-2.4.0-py3-none-macosx_11_0_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.4.0/nothing_less-2.4.0-py3-none-macosx_11_0_x86_64.whl) | 3.8 MiB | `native/darwin/x64` |
+| [nothing_less-2.4.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/mpryor/nothing-less/releases/download/2.4.0/nothing_less-2.4.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 3.8 MiB | `native/linux/arm64` |
+| [nothing_less-2.4.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl](https://github.com/mpryor/nothing-less/releases/download/2.4.0/nothing_less-2.4.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl) | 4.0 MiB | `native/linux/x64` |
+| [nothing_less-2.4.0.tar.gz](https://github.com/mpryor/nothing-less/releases/download/2.4.0/nothing_less-2.4.0.tar.gz) | 634.0 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for nothing-less lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T04:44:16Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T05:53:04Z._
