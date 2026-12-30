@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-nless, a TUI pager with advanced support for tabular data, inferring/swapping delimiters, and real-time event parsing. 
+A TUI for analyzing CSV, logs and JSON in the terminal: sort, filter and group files or live output
 
 [![x-cmd/install — nothing-less Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/nothing-less.svg)](https://x-cmd.com/install/nothing-less)
 
@@ -14,20 +14,20 @@ x install nothing-less
 
 ## Code insight
 
-Total: **54,314** lines of code across **107** files in the top 5 languages.
+Total: **54,489** lines of code across **107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 48,593 | 1,377 | 2,927 | 67 |
-| JavaScript | 2,086 | 138 | 77 | 14 |
+| JavaScript | 2,161 | 154 | 78 | 14 |
 | Python | 1,347 | 40 | 209 | 11 |
 | Json | 878 | 0 | 0 | 11 |
-| Css | 725 | 48 | 97 | 4 |
+| Css | 785 | 60 | 96 | 4 |
 
 ## Source
 
 - **Upstream**: <https://github.com/mpryor/nothing-less>
-- **Homepage**: <https://nless.dev/>
+- **Homepage**: <https://nless.dev>
 - **License**: MIT
 
 ## Release
@@ -38,22 +38,22 @@ Total: **54,314** lines of code across **107** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 299 · **Forks**: 8 · **Open issues**: 73 · **Contributors**: 3
+- **Stars**: 307 · **Forks**: 8 · **Open issues**: 73 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 59 · **Open PRs**: 0 · **Closed issues**: 55 · **Open issues**: 18 · **Commits**: 368
+- **Releases**: 62 · **Merged PRs**: 64 · **Open PRs**: 0 · **Closed issues**: 56 · **Open issues**: 17 · **Commits**: 373
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 42 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 62 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 42 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 62 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for nothing-less lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T05:53:04Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T04:53:47Z._

@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-nless, a TUI pager with advanced support for tabular data, inferring/swapping delimiters, and real-time event parsing. 
+A TUI for analyzing CSV, logs and JSON in the terminal: sort, filter and group files or live output
 
 [![x-cmd/install — nothing-less Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/nothing-less.svg?lang=zh)](https://x-cmd.com/install/nothing-less)
 
@@ -14,20 +14,20 @@ x install nothing-less
 
 ## 代码洞察
 
-合计: **54,314** 行代码（覆盖前 5 种语言、共 **107** 个文件）。
+合计: **54,489** 行代码（覆盖前 5 种语言、共 **107** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 48,593 | 1,377 | 2,927 | 67 |
-| JavaScript | 2,086 | 138 | 77 | 14 |
+| JavaScript | 2,161 | 154 | 78 | 14 |
 | Python | 1,347 | 40 | 209 | 11 |
 | Json | 878 | 0 | 0 | 11 |
-| Css | 725 | 48 | 97 | 4 |
+| Css | 785 | 60 | 96 | 4 |
 
 ## 源代码
 
 - **上游仓库**: <https://github.com/mpryor/nothing-less>
-- **官网**: <https://nless.dev/>
+- **官网**: <https://nless.dev>
 - **许可证**: MIT
 
 ## 发布
@@ -38,22 +38,22 @@ x install nothing-less
 
 ## 流行度
 
-- **Star**: 299 · **Fork**: 8 · **开放 issue**: 73 · **贡献者**: 3
+- **Star**: 307 · **Fork**: 8 · **开放 issue**: 73 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 62 · **已合并 PR**: 59 · **开放 PR**: 0 · **已关闭 issue**: 55 · **开放 issue**: 18 · **提交数**: 368
+- **发布数**: 62 · **已合并 PR**: 64 · **开放 PR**: 0 · **已关闭 issue**: 56 · **开放 issue**: 17 · **提交数**: 373
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 42 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 62 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 42 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 62 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -74,4 +74,4 @@ nothing-less 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T05:53:05Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T04:53:48Z._
